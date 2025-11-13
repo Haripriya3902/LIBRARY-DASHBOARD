@@ -1,46 +1,60 @@
 .signin-container {
+  background: url("https://images.unsplash.com/photo-1512820790803-83ca734da794")
+    no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.signin-box {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
   text-align: center;
-  margin-top: 100px;
-  font-family: Arial, sans-serif;
+  width: 350px;
 }
 
-.signin-form {
-  display: inline-block;
-  background: #f8f9fa;
-  padding: 20px;
-  border-radius: 8px;
-  box-shadow: 0 0 10px #ccc;
-}
-
-.signin-form input {
-  display: block;
-  width: 250px;
-  margin: 10px auto;
-  padding: 10px;
-}
-
-.signin-form button {
-  padding: 10px 20px;
-  background-color: #007bff;
-  color: white;
-  border: none;
-  cursor: pointer;
-}
-
-.signin-form button:hover {
-  background-color: #0056b3;
-}
-
-.error {
-  color: red;
-  margin-top: 10px;
-}
-
-.logout {
-  background-color: crimson;
-  color: white;
-  border: none;
-  padding: 10px;
-  cursor: pointer;
+.signin-box h2 {
   margin-bottom: 20px;
+  color: #333;
+}
+
+.signin-box input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.signin-box button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background-color: #a8dadc;
+  color: #333;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.signin-box button:hover {
+  background-color: #bde0fe;
+}
+
+.forgot-btn {
+  background: none;
+  color: #0077b6;
+  border: none;
+  margin-top: 10px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.forgot-btn:hover {
+  color: #005f73;
 }

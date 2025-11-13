@@ -1,44 +1,63 @@
-.App {
-  text-align: center;
+body {
   font-family: Arial, sans-serif;
-  padding: 20px;
-}
-
-.book-form {
-  margin-bottom: 20px;
-}
-
-.book-form input {
-  padding: 10px;
-  margin: 5px;
-  width: 200px;
-}
-
-.book-form button {
-  padding: 10px 15px;
-  background-color: #007bff;
-  color: white;
-  border: none;
-  cursor: pointer;
-}
-
-.book-list ul {
-  list-style: none;
+  background-color: #f7f9fc;
+  margin: 0;
   padding: 0;
 }
 
-.book-list li {
+.app-container {
   display: flex;
   justify-content: center;
   align-items: center;
-  margin: 5px 0;
+  height: 100vh;
 }
 
-.book-list button {
-  margin-left: 10px;
-  background-color: crimson;
+.signin-container,
+.forgot-container {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 300px;
+}
+
+.signin-form input,
+.forgot-form input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid gray;
+}
+
+.signin-form button,
+.forgot-form button {
+  background-color: #007bff;
   color: white;
+  padding: 10px 20px;
   border: none;
-  padding: 5px 10px;
+  border-radius: 6px;
   cursor: pointer;
+}
+
+.signin-form button:hover,
+.forgot-form button:hover {
+  background-color: #0056b3;
+}
+
+.forgot-link,
+.back-link {
+  margin-top: 10px;
+}
+
+.forgot-link a,
+.back-link a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.forgot-link a:hover,
+.back-link a:hover {
+  text-decoration: underline;
 }
