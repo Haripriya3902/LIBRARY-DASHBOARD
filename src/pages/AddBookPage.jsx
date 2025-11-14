@@ -23,17 +23,17 @@ function AddBookPage({ onAddBook }) {
 
   const handleLogout = () => {
     alert("You have been logged out!");
-    navigate("/"); // Redirect to login page
+    navigate("/");
   };
 
   return (
     <div style={styles.background}>
-      {/* ✅ Logout button */}
       <button onClick={handleLogout} style={styles.logoutBtn}>🚪 Logout</button>
 
       <div style={styles.overlay}>
         <div style={styles.container}>
           <h2>➕ Add New Book</h2>
+
           <form onSubmit={handleSubmit} style={styles.form}>
             <input
               type="text"
@@ -43,6 +43,7 @@ function AddBookPage({ onAddBook }) {
               required
               style={styles.input}
             />
+
             <input
               type="text"
               placeholder="Author"
@@ -51,14 +52,24 @@ function AddBookPage({ onAddBook }) {
               required
               style={styles.input}
             />
-            <input
-              type="text"
-              placeholder="Category"
+
+            {/* ✅ Category Dropdown */}
+            <select
               value={category}
               onChange={(e) => setCategory(e.target.value)}
               required
               style={styles.input}
-            />
+            >
+              <option value="">-- Select Category --</option>
+              <option value="Fiction">Fiction</option>
+              <option value="Science">Science</option>
+              <option value="Technology">Technology</option>
+              <option value="History">History</option>
+              <option value="Biography">Biography</option>
+              <option value="Education">Education</option>
+              <option value="Kids">Kids</option>
+            </select>
+
             <input
               type="number"
               placeholder="Year of Publishing"
@@ -66,6 +77,7 @@ function AddBookPage({ onAddBook }) {
               onChange={(e) => setYear(e.target.value)}
               style={styles.input}
             />
+
             <button type="submit" style={styles.addBtn}>📘 Add Book</button>
           </form>
         </div>
@@ -97,11 +109,7 @@ const styles = {
     width: "80%",
     maxWidth: "500px",
   },
-  form: {
-    display: "flex",
-    flexDirection: "column",
-    gap: "12px",
-  },
+  form: { display: "flex", flexDirection: "column", gap: "12px" },
   input: {
     padding: "10px",
     borderRadius: "6px",
